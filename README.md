@@ -48,7 +48,7 @@ Specifying the context and requirements of a system
 
 
 # CLASS DIAGRAM
-<img width="847" height="643" alt="image" src="https://github.com/user-attachments/assets/886cb03b-597d-4597-aa07-f1d2f4fadc0b" />
+<img width="915" height="550" alt="image" src="https://github.com/user-attachments/assets/359af230-8fa1-4415-8557-b6920852f930" />
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
