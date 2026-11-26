@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230188
+# Name:K MONISHWAR
+# Date: 25/11/2026
 
 
 # AIM:
@@ -24,6 +24,7 @@ To develop the Hospital Management System using Star UML.
 UML DIAGRAMS
 
 # USE CASE DIAGRAM
+<img width="912" height="665" alt="image" src="https://github.com/user-attachments/assets/5f071c2f-a25b-4739-8dac-0eef45db57d4" />
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
 
@@ -47,6 +48,7 @@ Specifying the context and requirements of a system
 
 
 # CLASS DIAGRAM
+<img width="847" height="643" alt="image" src="https://github.com/user-attachments/assets/886cb03b-597d-4597-aa07-f1d2f4fadc0b" />
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
@@ -63,6 +65,7 @@ Create detailed charts that…
 
 
 # COMMUNICTION DIAGRAM:
+<img width="877" height="608" alt="image" src="https://github.com/user-attachments/assets/b9bc28a7-446f-4647-9f3d-a8cdf7b8a9bd" />
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
@@ -72,6 +75,7 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 
 # PACKAGE DIAGRAM:
+<img width="928" height="672" alt="image" src="https://github.com/user-attachments/assets/30a19eed-0191-4480-8bd2-746ec37e6c12" />
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
@@ -87,6 +91,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 # ACTIVITY DIAGRAM:
+<img width="730" height="621" alt="image" src="https://github.com/user-attachments/assets/b10ed3c5-31da-4514-90b7-d3c0559b807f" />
 
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
 
@@ -103,6 +108,7 @@ Describe the steps performed in a UML use case.
 
 
 # SEQUENCE DIAGRAM
+<img width="782" height="673" alt="image" src="https://github.com/user-attachments/assets/6d190da7-b5c7-446a-8e05-8a5c9f73314e" />
 
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
