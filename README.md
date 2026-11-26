@@ -75,7 +75,7 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 
 # PACKAGE DIAGRAM:
-<img width="928" height="672" alt="image" src="https://github.com/user-attachments/assets/30a19eed-0191-4480-8bd2-746ec37e6c12" />
+<img width="898" height="613" alt="image" src="https://github.com/user-attachments/assets/fbf50ee3-d227-4f68-84b1-982d50fa9bef" />
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
